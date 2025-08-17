@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCar - Loja de Carros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚗 AutoCar</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<main>
+    <!-- Seção Início -->
+    <section id="inicio">
+        <h2>Bem-vindo à AutoCar</h2>
+        <p>A melhor loja de carros esportivos do Brasil 🚘🔥</p>
+    </section>
+
+    <!-- Seção Modelos -->
+    <section id="modelos">
+        <h2>Nossos Carros</h2>
+        <div class="carros-container">
+            <div class="carro-card">
+                <img src="mustang.jpg" alt="Mustang GT">
+                <h3>Mustang GT</h3>
+                <p class="preco">R$ 350.000</p>
+                <button onclick="abrirModal('Mustang GT', 'V8 5.0, 450 cv, 0-100km/h em 4s')">Ver detalhes</button>
+            </div>
+
+            <div class="carro-card">
+                <img src="camaro 2.jpeg" alt="Camaro">
+                <h3>Camaro</h3>
+                <p class="preco">R$ 370.000</p>
+                <button onclick="abrirModal('Camaro', 'Motor V8 6.2, 455 cv, 0-100km/h em 4,2s')">Ver detalhes</button>
+            </div>
+
+            <div class="carro-card">
+                <img src="m4.jpeg" alt="BMW M4">
+                <h3>BMW M4</h3>
+                <p class="preco">R$ 500.000</p>
+                <button onclick="abrirModal('BMW M4', 'Motor 3.0 biturbo, 510 cv, 0-100km/h em 3,8s')">Ver detalhes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <p>Email: contato@autocar.com</p>
+        <p>Telefone: (11) 99999-9999</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 AutoCar. Todos os direitos reservados.</p>
+</footer>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal()">&times;</span>
+        <h2 id="modal-titulo"></h2>
+        <p id="modal-detalhes"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
